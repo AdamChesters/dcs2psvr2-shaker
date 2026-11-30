@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.4 Alpha
+
+- Feedback / Support: new Discord invite link. The old invite had expired.
+- Feedback / Support: PayPal removed. GitHub Sponsors and Buy Me a Coffee remain.
+- Dear ImGui updated from 1.92.8 to 1.93.0. No changes to haptics, aircraft profiles or settings.
+
 ## 0.1.3 Alpha
 
 - PSVR2Toolkit: newer Toolkit releases, including v1.0.0-experimental-3, now work. The app no longer refuses Toolkit builds it has not seen before, so the "toolkit DLL build has not been validated" error is gone.

@@ -633,13 +633,13 @@ void App::render(void* logo,std::function<void*(const std::string&)> socialIcon)
                 draw->AddText({origin.x+2,top},ink,"25");draw->AddText({origin.x+7,bottom-ImGui::GetFontSize()},ink,"0");
                 for(int sec=0;sec<=6;++sec){
                     const float x=left+(right-left)*sec/6;
-                    draw->AddLine({x,top},{x,bottom},grid);
+                    draw->AddLineV(x,top,bottom,grid);
                     char label[8];std::snprintf(label,sizeof(label),"%ds",sec);
                     draw->AddText({x-ImGui::CalcTextSize(label).x*.5f,origin.y+height+3},ink,label);
                 }
                 for(int value:{0,10,25}){
                     const float y=bottom-(bottom-top)*value/25;
-                    draw->AddLine({left,y},{right,y},grid);
+                    draw->AddLineH(left,right,y,grid);
                 }
                 auto point=[&](int ms,int motor){return ImVec2(left+(right-left)*ms/hapticTestDurationMs,bottom-(bottom-top)*motor/25);};
                 int prior=hapticTestMotor(test,0,s.motorCap);

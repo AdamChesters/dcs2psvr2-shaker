@@ -59,7 +59,7 @@ void App::renderSupport(const SupportIdentity& identity){
         ImGui::TextWrapped("%s",text(c["intro"].get<std::string>(),identity.appName).c_str());
         ImGui::Spacing();ImGui::SeparatorText(c["donationTitle"].get<std::string>().c_str());
         ImGui::TextWrapped("%s",c["donationText"].get<std::string>().c_str());
-        if(ImGui::BeginTable("DonationButtons",3,ImGuiTableFlags_SizingStretchSame)){
+        if(ImGui::BeginTable("DonationButtons",int(c["platforms"].size()),ImGuiTableFlags_SizingStretchSame)){
             for(const auto& platform:c["platforms"]){
                 ImGui::TableNextColumn();if(ImGui::Button(platform["label"].get<std::string>().c_str(),{-1,44}))ShellExecuteW(nullptr,L"open",wide(platform["url"].get<std::string>()).c_str(),nullptr,nullptr,SW_SHOWNORMAL);
                 for(const auto& note:platform["notes"])mutedText(note.get<std::string>().c_str());

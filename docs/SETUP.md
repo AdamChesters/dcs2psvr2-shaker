@@ -24,7 +24,7 @@ After each headset power-on, follow this order:
 3. Open dcs2psvr2-shaker. Use Tests to confirm that you feel vibration; the app cannot automatically validate the jailbreak.
 4. Start DCS, enter a supported aircraft, unpause, check telemetry/aircraft lights and unmute output.
 
-For help, [open a GitHub issue](https://github.com/AdamChesters/dcs2psvr2-shaker/issues/new), or ask on [Discord](https://discord.gg/fs4WyaQPA) or [Reddit](https://www.reddit.com/r/AdamChsLab/). dcs2psvr2-shaker does not install Toolkit, flash firmware or run the jailbreak automatically.
+For help, [open a GitHub issue](https://github.com/AdamChesters/dcs2psvr2-shaker/issues/new), or ask on [Discord](https://discord.gg/m8VUNWU3PP) or [Reddit](https://www.reddit.com/r/AdamChsLab/). dcs2psvr2-shaker does not install Toolkit, flash firmware or run the jailbreak automatically.
 
 ## First use
 

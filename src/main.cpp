@@ -68,6 +68,7 @@ void style(){
     c[ImGuiCol_CheckMark]={.35f,.73f,.84f,1};c[ImGuiCol_SliderGrab]={.29f,.65f,.75f,1};c[ImGuiCol_SliderGrabActive]={.44f,.82f,.91f,1};
     c[ImGuiCol_PlotHistogram]=c[ImGuiCol_CheckMark];c[ImGuiCol_PlotLines]=c[ImGuiCol_CheckMark];
     c[ImGuiCol_TableBorderLight]={.23f,.23f,.25f,1}; // table row separators as before Dear ImGui 1.93 refreshed its default dark style
+    c[ImGuiCol_PopupBg]={.08f,.08f,.08f,.94f}; // dialog and dropdown background as before Dear ImGui 1.93.1 changed its default
 }
 }
 int runWindow(HINSTANCE instance){

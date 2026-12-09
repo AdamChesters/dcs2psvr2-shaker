@@ -1,7 +1,7 @@
 {
   "name": "dcs2psvr2-shaker",
   "version": "0.1.4",
-  "builtin-baseline": "6c1cdcc87479e6b4949f67876b2e8b9d51da459a",
+  "builtin-baseline": "e5f0570b8eed40ec06034b6a145253623781f1f1",
   "dependencies": [
     { "name": "imgui", "features": ["win32-binding", "dx11-binding"] },
     "nlohmann-json"

@@ -1,11 +1,11 @@
 #ifndef AppVersion
-  #define AppVersion "0.1.4-alpha"
+  #define AppVersion "0.1.5-alpha"
 #endif
 #ifndef AppNumericVersion
-  #define AppNumericVersion "0.1.4"
+  #define AppNumericVersion "0.1.5"
 #endif
 #ifndef AppDisplayVersion
-  #define AppDisplayVersion "0.1.4 Alpha"
+  #define AppDisplayVersion "0.1.5 Alpha"
 #endif
 #ifndef PackageDir
   #define PackageDir "..\dist\package"

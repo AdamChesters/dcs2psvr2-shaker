@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.5 Alpha
+
+- Dear ImGui updated from 1.93.0 to 1.93.1. Dropdown and section arrows are now line-drawn instead of filled, and section headers are slightly narrower.
+- No changes to haptics, aircraft profiles or settings.
+
 ## 0.1.4 Alpha
 
 - Feedback / Support: new Discord invite link. The old invite had expired.

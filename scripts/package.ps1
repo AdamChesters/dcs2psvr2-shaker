@@ -18,6 +18,7 @@ Compress-Archive -Path (Join-Path $packageRoot '*') -DestinationPath $archive -F
 if (-not (Test-Path -LiteralPath $InnoCompiler)) { throw 'Set -InnoCompiler to the installed ISCC.exe path. The portable ZIP is ready.' }
 & $InnoCompiler "/DAppVersion=$releaseVersion" "/DAppNumericVersion=$numericVersion" "/DAppDisplayVersion=$displayVersion" (Join-Path $projectRoot 'installer\dcs2psvr2-shaker.iss')
 if ($LASTEXITCODE -ne 0) { throw 'Installer compilation failed' }
+# Windows PowerShell adds a BOM with utf8, so sha256sum skips the first file.
 Get-FileHash -Algorithm SHA256 -LiteralPath $archive,(Join-Path $projectRoot "dist\dcs2psvr2-shaker-$releaseVersion-Setup.exe") | ForEach-Object {
     "$($_.Hash.ToLowerInvariant())  $([IO.Path]::GetFileName($_.Path))"
-} | Set-Content -Encoding utf8 (Join-Path $projectRoot 'dist\SHA256SUMS.txt')
+} | Set-Content -Encoding ascii (Join-Path $projectRoot 'dist\SHA256SUMS.txt')
